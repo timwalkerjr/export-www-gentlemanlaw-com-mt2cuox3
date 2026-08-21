@@ -25,5 +25,4 @@ jobs:
         uses: designmodo/static-app-deploy-action@v1.0.0
         with:
           api-key: ${{ secrets.STATIC_APP_API_KEY }}
-          pid: ${{ vars.STATIC_APP_PID }}
           build-dir: ./
