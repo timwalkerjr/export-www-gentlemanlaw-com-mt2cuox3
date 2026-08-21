@@ -1,0 +1,793 @@
+[
+  {
+    "url": "https://www.gentlemanlaw.com/",
+    "score": 90,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "27 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Chicago Attorney Joseph T. Gentleman | Illinois Law Firm",
+      "description": "Experienced Chicago attorney Joseph T. Gentleman provides legal services in Illinois. 25+ years representing plaintiffs in complex litigation. Free consultation.",
+      "canonical": "https://www.gentlemanlaw.com/",
+      "ogImage": "https://cdn.prod.website-files.com/688670b5665ad884c6340cbe/688671cf04366a92d91d171c_relume-262707.jpeg"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/articles",
+    "score": 90,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "18 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Articles by Joseph T. Gentleman | Gentleman Law Chicago",
+      "description": "Legal insights on malpractice, breach of contract, and commercial litigation from Chicago attorney Joseph T. Gentleman. Plaintiff representation since 1998.",
+      "canonical": "https://www.gentlemanlaw.com/articles",
+      "ogImage": "https://cdn.prod.website-files.com/688670b5665ad884c6340cbe/688671cf04366a92d91d171c_relume-262707.jpeg"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/attorney/joseph-t-gentleman",
+    "score": 90,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "Meta description too long (470 chars). May be truncated."
+      },
+      {
+        "type": "warning",
+        "message": "4 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Joseph T. Gentleman - Gentleman Law",
+      "description": "Joseph T. Gentleman is a Chicago-based attorney with over 25 years of experience representing plaintiffs in complex litigation matters. A Northwestern University graduate and John Marshall Law School Law Review member, he earned the prestigious AV Preeminent rating from Martindale-Hubbell in his first year of eligibility. He maintains offices in Chicago, Illinois and has been recognized multiple times as a Super Lawyer for his work in professional malpractice cases.",
+      "canonical": "https://www.gentlemanlaw.com/attorney/joseph-t-gentleman",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/68d09a7da35c279033aab2f1_5e5d564eddb67994d831b571_joseph-t-gentleman-chicago-business-lawyer.2-p-800.avif"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/disclaimer",
+    "score": 90,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "Title too short (26 chars). Aim for 50-60 characters."
+      },
+      {
+        "type": "warning",
+        "message": "Meta description too short (20 chars). Aim for 150-160 characters."
+      },
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Disclaimer - Gentleman Law",
+      "description": "Attorney disclaimer.",
+      "canonical": "https://www.gentlemanlaw.com/disclaimer",
+      "ogImage": "https://cdn.prod.website-files.com/688670b5665ad884c6340cbe/692dc7c7fc3c68f5f0262e57_gentlemanlaw-webclip.png"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/practice-areas",
+    "score": 90,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "25 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Practice Areas | Gentleman Law Chicago IL",
+      "description": "Legal malpractice, breach of contract, commercial litigation, lender liability, appellate law. Plaintiff-only representation in Chicago and Illinois.",
+      "canonical": "https://www.gentlemanlaw.com/practice-areas",
+      "ogImage": "https://cdn.prod.website-files.com/688670b5665ad884c6340cbe/68cda674f5f2375508928a9e_ris3eov9gom.jpg"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/articles/appeals-and-appellate-law-reversing-unfavorable-trial-decisions-in-illinois",
+    "score": 95,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "Meta description too short (118 chars). Aim for 150-160 characters."
+      },
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Reversing Trial Decisions with Expert Appellate Lawyers in Illinois",
+      "description": "Navigate complex appeals with top Illinois appellate lawyers. Overturn unfavorable decisions in Chicago & Cook County.",
+      "canonical": "https://www.gentlemanlaw.com/articles/appeals-and-appellate-law-reversing-unfavorable-trial-decisions-in-illinois",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/6a7cc41122ccfef1659d7662_c4343f23-95db-44d8-a4b4-2e0008397d5a.webp"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/articles/asset-protection-strategies-for-small-business-owners-legal-solutions-against-creditors",
+    "score": 95,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "Meta description too short (103 chars). Aim for 150-160 characters."
+      },
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Asset Protection Strategies for Illinois Small Businesses",
+      "description": "Discover legal solutions to protect your small business assets in Illinois from creditors and disputes.",
+      "canonical": "https://www.gentlemanlaw.com/articles/asset-protection-strategies-for-small-business-owners-legal-solutions-against-creditors",
+      "ogImage": null
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/articles/professional-malpractice-beyond-attorneys-insurance-claims-and-corporate-wrongdoing",
+    "score": 95,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "Meta description too short (115 chars). Aim for 150-160 characters."
+      },
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Professional Malpractice: Insurance & Corporations",
+      "description": "Explore insurance and corporate malpractice in Illinois. Learn about claims and negligence issues beyond attorneys.",
+      "canonical": "https://www.gentlemanlaw.com/articles/professional-malpractice-beyond-attorneys-insurance-claims-and-corporate-wrongdoing",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/6a6bda3c446b19b7b81dbcb9_7524ea01-6de5-4656-8bb1-ede1bd63a507.webp"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/articles/we-take-on-tough-cases-across-illinois-and-the-midwest",
+    "score": 96,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "Meta description too long (257 chars). May be truncated."
+      },
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "We Take On Tough Cases Across Illinois and the Midwest",
+      "description": "When your business faces complex litigation, geography shouldn't limit your access to fearless legal representation. Since 1998, Gentleman Law has fought for clients throughout Illinois and beyond, taking on the tough cases other attorneys refuse to handle.",
+      "canonical": "https://www.gentlemanlaw.com/articles/we-take-on-tough-cases-across-illinois-and-the-midwest",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/690a2705afa26d107b053c7d_Shutterstock_660226651.jpg"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/articles/who-we-fight-for-plaintiff-only-representation-since-1998",
+    "score": 96,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "Meta description too long (364 chars). May be truncated."
+      },
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Who We Fight For: Plaintiff-Only Representation Since 1998",
+      "description": "For nearly 30 years, Gentleman Law has stood with one principle: we fight exclusively for plaintiffs - real people and small businesses harmed by the wrongful conduct of others. When insurance companies, banks, large corporations, or government institutions cause you harm, we level the playing field with aggressive representation and proven courtroom experience.",
+      "canonical": "https://www.gentlemanlaw.com/articles/who-we-fight-for-plaintiff-only-representation-since-1998",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/690a2bcf2468983d5b5a352f_Shutterstock_1475824919.jpg"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/articles/breach-of-contract-disputes-your-rights-as-a-small-business-owner-in-illinois",
+    "score": 98,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Breach of Contract Disputes in Illinois",
+      "description": "Discover your rights as an Illinois small business owner facing a breach of contract. Learn how to navigate these disputes and protect your interests.",
+      "canonical": "https://www.gentlemanlaw.com/articles/breach-of-contract-disputes-your-rights-as-a-small-business-owner-in-illinois",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/6a205614794131f57b66176c_3d52c860-3c6f-4919-8ecb-30b13fb3a3b1.webp"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/articles/commercial-litigation-vs-mediation-when-to-pursue-aggressive-legal-action",
+    "score": 98,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Commercial Litigation vs Mediation: Decide Wisely",
+      "description": "Explore when to choose commercial litigation or mediation in business disputes. Get expert insights for informed decision-making.",
+      "canonical": "https://www.gentlemanlaw.com/articles/commercial-litigation-vs-mediation-when-to-pursue-aggressive-legal-action",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/6a7cc4143f264355f4603c05_34dc1fbb-e79a-485b-aff8-7824b065ead3.webp"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/articles/family-trust-disputes-and-estate-litigation-protecting-your-interests-in-illinois",
+    "score": 98,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Family Trust & Estate Litigation in Illinois",
+      "description": "Navigate complex family trust disputes and estate litigation in Illinois. Learn how to protect your interests effectively in legal conflicts.",
+      "canonical": "https://www.gentlemanlaw.com/articles/family-trust-disputes-and-estate-litigation-protecting-your-interests-in-illinois",
+      "ogImage": null
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/articles/how-banks-violate-good-faith-and-fair-dealing-a-lender-liability-guide",
+    "score": 98,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Breach of Good Faith: Lender Liability Guide",
+      "description": "Learn about lender liability, how banks breach good faith, and your rights to legal redress. Contact a Chicago bank misconduct attorney now.",
+      "canonical": "https://www.gentlemanlaw.com/articles/how-banks-violate-good-faith-and-fair-dealing-a-lender-liability-guide",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/6a2056180931fdb7deddfdb1_3d5d3779-7275-4112-9b48-64da8c527850.webp"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/articles/legal-malpractice-claims-in-chicago-how-to-prove-your-attorney-failed-you",
+    "score": 98,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Legal Malpractice Claims: Prove Attorney Negligence in Chicago",
+      "description": "Explore how to prove legal malpractice in Chicago. Discover what constitutes attorney negligence and how to pursue your claim.",
+      "canonical": "https://www.gentlemanlaw.com/articles/legal-malpractice-claims-in-chicago-how-to-prove-your-attorney-failed-you",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/6a15e445fbd88b90fb58f81b_2148b5f4-df19-49b4-9184-b524becc0f0b.webp"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/articles/lender-liability-what-borrowers-need-to-know-about-wrongful-lending-practices",
+    "score": 98,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Lender Liability in Illinois: Protecting Borrowers",
+      "description": "Learn about lender liability and how to safeguard against wrongful lending practices in Chicago. Protect your rights with expert legal guidance.",
+      "canonical": "https://www.gentlemanlaw.com/articles/lender-liability-what-borrowers-need-to-know-about-wrongful-lending-practices",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/6a205610c44ce6439db42b2a_63a27911-1f43-42e2-90d0-fa7363783947.webp"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/articles/the-case-within-a-case-understanding-legal-malpractice-litigation-strategy",
+    "score": 98,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Understanding Legal Malpractice: Case Within a Case",
+      "description": "Explore the 'case within a case' strategy in legal malpractice claims and how to navigate litigation with expertise in Chicago.",
+      "canonical": "https://www.gentlemanlaw.com/articles/the-case-within-a-case-understanding-legal-malpractice-litigation-strategy",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/6a205612b6963cbaf60f232b_a1f8bc61-33ee-4476-bc16-72920318b930.webp"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/articles/what-all-jurors-should-know",
+    "score": 98,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "What All Jurors Should Know | Chicago Attorney Insights",
+      "description": "Essential insights for jurors from experienced Chicago attorney Joseph T. Gentleman. Learn about insurance companies and civil trial procedures in Illinois.",
+      "canonical": "https://www.gentlemanlaw.com/articles/what-all-jurors-should-know",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/68f8fe72093164d3ab8677b0_shutterstock_2451295245.avif"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/articles/what-is-a-reasonable-attorney-fee",
+    "score": 98,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "What is a Reasonable Attorney Fee? | Chicago Legal Guide",
+      "description": "Learn about reasonable attorney fees in Illinois from experienced Chicago lawyer Joseph T. Gentleman. Guide to fee agreements and client rights.",
+      "canonical": "https://www.gentlemanlaw.com/articles/what-is-a-reasonable-attorney-fee",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/68f907c25c1fb561533147d1_61b124f9-b5c3-4b0a-a26b-ccce79c42d3f.avif"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/articles/when-insurance-companies-wrongfully-deny-claims-your-legal-options-in-illinois",
+    "score": 98,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Wrongful Insurance Denial in Illinois: Legal Options",
+      "description": "Explore legal solutions for wrongful insurance denials in Illinois. Protect your rights with authoritative guidance from insurance dispute experts.",
+      "canonical": "https://www.gentlemanlaw.com/articles/when-insurance-companies-wrongfully-deny-claims-your-legal-options-in-illinois",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/6a7cc41877cf701208e29151_6d49833f-01fb-4aeb-a0fe-ea396af32910.webp"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/articles/who-do-i-represent",
+    "score": 98,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Who Do I Represent? | Chicago Plaintiff Attorney Guide",
+      "description": "Learn about Joseph T. Gentleman's practice representing plaintiffs vs. defendants. Chicago attorney's guide to choosing the right legal representation.",
+      "canonical": "https://www.gentlemanlaw.com/articles/who-do-i-represent",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/68f9074880be3204cd5e710d_Shutterstock_2534965197.avif"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/articles/why-plaintiff-only-representation-matters-eliminating-conflicts-of-interest-in-your-legal-malpractice-case",
+    "score": 98,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Why Plaintiff-Only Representation Matters",
+      "description": "Discover how plaintiff-only law firms like Gentleman Law eliminate conflicts and offer zealous advocacy in Chicago malpractice cases.",
+      "canonical": "https://www.gentlemanlaw.com/articles/why-plaintiff-only-representation-matters-eliminating-conflicts-of-interest-in-your-legal-malpractice-case",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/6a7cc41ec0b51433e48dee0e_14669e1a-df93-409f-bc8b-c35954ccef3c.webp"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/legal-service/appellate-law-and-appeals",
+    "score": 98,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Appellate Attorney Chicago | Illinois Appeals Lawyer",
+      "description": "Experienced appellate attorney in Chicago. Joseph T. Gentleman handles complex appeals in Illinois state and federal courts with 25+ years experience.",
+      "canonical": "https://www.gentlemanlaw.com/legal-service/appellate-law-and-appeals",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/68d0364d21ac613f54c79df3_68cda67423caa0a031c910c3_3scbuulajgg.avif"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/legal-service/breach-of-contract",
+    "score": 98,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Breach of Contract Attorney Chicago | Illinois Contract Law",
+      "description": "Chicago breach of contract attorney with 25+ years experience. Joseph T. Gentleman handles contract disputes and quasi-contract claims in Illinois.",
+      "canonical": "https://www.gentlemanlaw.com/legal-service/breach-of-contract",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/68d0367f7a6cbec1fe02f8ef_688672065c8fc8793755ed99_relume-266061.avif"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/legal-service/commercial-litigation",
+    "score": 98,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Commercial Litigation Attorney Chicago | Joseph Gentleman",
+      "description": "Expert commercial litigation attorney in Chicago. Joseph T. Gentleman handles business disputes for individuals and small businesses throughout Illinois.",
+      "canonical": "https://www.gentlemanlaw.com/legal-service/commercial-litigation",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/68d039a1dbb000eb731ae2d6_688671cf04366a92d91d171c_relume-262707.avif"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/legal-service/family-disputes-involving-trusts-probate-estates-or-partnerships",
+    "score": 98,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Family Trust Disputes Attorney Chicago | Estate Litigation",
+      "description": "Chicago attorney handling family disputes involving trusts, estates, and probate. Joseph T. Gentleman represents clients in complex inheritance cases.",
+      "canonical": "https://www.gentlemanlaw.com/legal-service/family-disputes-involving-trusts-probate-estates-or-partnerships",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/68d036397313122cbe205c17_68cda67438608ca71687d96b_hoy29nl9cq8.avif"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/legal-service/legal-malpractice",
+    "score": 98,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Legal Malpractice Attorney Chicago | Lawyer Negligence",
+      "description": "Chicago legal malpractice attorney Joseph T. Gentleman represents clients harmed by attorney negligence. 25+ years experience in professional liability.",
+      "canonical": "https://www.gentlemanlaw.com/legal-service/legal-malpractice",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/68d038e67a6cbec1fe034caf_688671f9941095af17692af0_relume-266073.avif"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/legal-service/lender-liability",
+    "score": 98,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Lender Liability Attorney Chicago | Bank Dispute Lawyer",
+      "description": "Chicago lender liability attorney Joseph T. Gentleman helps borrowers fight unfair bank practices. Experienced in TILA violations and asset protection.",
+      "canonical": "https://www.gentlemanlaw.com/legal-service/lender-liability",
+      "ogImage": "https://cdn.prod.website-files.com/6886784632d11de7bb59746f/68d036270afdfa5ff8ac1c85_68cda6741f34e5a010d86c18_hbb_swgrce4.avif"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/notable-cases",
+    "score": 98,
+    "issues": [
+      {
+        "type": "warning",
+        "message": "1 image(s) missing alt text"
+      }
+    ],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Notable Legal Cases | Joseph T. Gentleman Chicago Attorney",
+      "description": "Explore successful legal cases handled by Joseph T. Gentleman. Multi-million dollar recoveries in legal malpractice and commercial litigation in Illinois.",
+      "canonical": "https://www.gentlemanlaw.com/notable-cases",
+      "ogImage": "https://cdn.prod.website-files.com/688670b5665ad884c6340cbe/68cda674f5f2375508928a9e_ris3eov9gom.jpg"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/contact",
+    "score": 100,
+    "issues": [],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "All images have alt attributes",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Contact Chicago Attorney Joseph T. Gentleman | Free Consult",
+      "description": "Contact Joseph T. Gentleman's Chicago law office for free legal consultation. Serving Illinois clients in legal malpractice and commercial litigation cases.",
+      "canonical": "https://www.gentlemanlaw.com/contact",
+      "ogImage": "https://cdn.prod.website-files.com/688670b5665ad884c6340cbe/688671e3b220c0b7d424a9aa_relume-266053.jpeg"
+    }
+  },
+  {
+    "url": "https://www.gentlemanlaw.com/reviews",
+    "score": 100,
+    "issues": [],
+    "passed": [
+      "Title tag is properly configured",
+      "Meta description is properly configured",
+      "Single H1 heading present",
+      "All images have alt attributes",
+      "Canonical URL is set",
+      "Open Graph meta tags present",
+      "Viewport meta tag present",
+      "Language attribute set"
+    ],
+    "meta": {
+      "title": "Client Reviews | Joseph T. Gentleman Attorney Chicago",
+      "description": "Read testimonials from clients who trusted Joseph T. Gentleman with complex legal malpractice, commercial litigation, and business disputes. Proven results.",
+      "canonical": "https://www.gentlemanlaw.com/reviews",
+      "ogImage": "https://cdn.prod.website-files.com/688670b5665ad884c6340cbe/688671e3b220c0b7d424a9aa_relume-266053.jpeg"
+    }
+  }
+]

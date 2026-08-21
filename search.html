@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Site Search</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f8f9fa; color: #1a1a2e; padding: 2rem; }
+.search-container { max-width: 640px; margin: 0 auto; }
+h1 { font-size: 1.5rem; margin-bottom: 1rem; }
+input[type="search"] { width: 100%; padding: 0.75rem 1rem; font-size: 1rem; border: 2px solid #e2e8f0; border-radius: 8px; outline: none; transition: border-color 0.2s; }
+input[type="search"]:focus { border-color: #6366f1; }
+.results { margin-top: 1.5rem; }
+.result-item { background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 1rem; margin-bottom: 0.75rem; text-decoration: none; display: block; color: inherit; transition: box-shadow 0.2s; }
+.result-item:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+.result-title { font-weight: 600; color: #4f46e5; margin-bottom: 0.25rem; }
+.result-path { font-size: 0.8rem; color: #64748b; margin-bottom: 0.25rem; }
+.result-excerpt { font-size: 0.9rem; color: #475569; }
+.no-results { color: #94a3b8; text-align: center; padding: 2rem 0; }
+.count { font-size: 0.85rem; color: #94a3b8; margin-bottom: 0.75rem; }
+</style>
+</head>
+<body>
+<div class="search-container">
+<h1>Search</h1>
+<input type="search" id="q" placeholder="Search pages..." autofocus>
+<div class="results" id="results"></div>
+</div>
+<script>
+(function() {
+var pages = [{"path":"/","title":"Chicago Attorney Joseph T. Gentleman | Illinois Law Firm","description":"Experienced Chicago attorney Joseph T. Gentleman provides legal services in Illinois. 25+ years representing plaintiffs in complex litigation. Free consultation.","excerpt":"Chicago's Legal Malpractice, Breach of Contract, Business and Commercial Litigation Law Firm by Joseph T. Gentleman. We've served Chicago and all of Illinois for over 25 years. Contact us to discuss y"},{"path":"/articles","title":"Articles by Joseph T. Gentleman | Gentleman Law Chicago","description":"Legal insights on malpractice, breach of contract, and commercial litigation from Chicago attorney Joseph T. Gentleman. Plaintiff representation since 1998.","excerpt":"Since its inception in 1998, Gentleman Law has focused its practice on representing"},{"path":"/attorney","title":"Joseph T. Gentleman - Gentleman Law","description":"Joseph T. Gentleman is a Chicago-based attorney with over 25 years of experience representing plaintiffs in complex litigation matters. A Northwestern University graduate and John Marshall Law School Law Review member, he earned the prestigious AV Preeminent rating from Martindale-Hubbell in his first year of eligibility. He maintains offices in Chicago, Illinois and has been recognized multiple times as a Super Lawyer for his work in professional malpractice cases.","excerpt":"Managing Attorney"},{"path":"/contact","title":"Contact Chicago Attorney Joseph T. Gentleman | Free Consult","description":"Contact Joseph T. Gentleman","excerpt":"Reach out to us for expert legal assistance."},{"path":"/disclaimer","title":"Disclaimer - Gentleman Law","description":"Attorney disclaimer.","excerpt":"Disclaimer: The information provided on this website is intended for general informational purposes only and should not be construed as"},{"path":"/legal-service","title":"Appellate Attorney Chicago | Illinois Appeals Lawyer","description":"Experienced appellate attorney in Chicago. Joseph T. Gentleman handles complex appeals in Illinois state and federal courts with 25+ years experience.","excerpt":"Illinois law provides an absolute right to appeal final judgments to the appellate court, but strict timing requirements and complex procedural rules make experienced counsel essential. Appeals must b"},{"path":"/notable-cases","title":"Notable Legal Cases | Joseph T. Gentleman Chicago Attorney","description":"Explore successful legal cases handled by Joseph T. Gentleman. Multi-million dollar recoveries in legal malpractice and commercial litigation in Illinois.","excerpt":"I have represented clients suing attorneys for legal malpractice for close to 30 years throughout Illinois.&nbsp; What this means is that I have represented"},{"path":"/practice-areas","title":"Practice Areas | Gentleman Law Chicago IL","description":"Legal malpractice, breach of contract, commercial litigation, lender liability, appellate law. Plaintiff-only representation in Chicago and Illinois.","excerpt":"Since its inception in 1998, Gentleman Law has focused its practice on representing"},{"path":"/reviews","title":"Client Reviews | Joseph T. Gentleman Attorney Chicago","description":"Read testimonials from clients who trusted Joseph T. Gentleman with complex legal malpractice, commercial litigation, and business disputes. Proven results.","excerpt":"Don't let wrongful injuries go unchallenged. We are here to protect your rights."}];
+var input = document.getElementById('q');
+var resultsEl = document.getElementById('results');
+
+function search(query) {
+    if (!query || query.length < 2) { resultsEl.innerHTML = ''; return; }
+    var q = query.toLowerCase();
+    var matches = pages.filter(function(p) {
+        return (p.title && p.title.toLowerCase().indexOf(q) !== -1) ||
+               (p.description && p.description.toLowerCase().indexOf(q) !== -1) ||
+               (p.excerpt && p.excerpt.toLowerCase().indexOf(q) !== -1);
+    });
+    if (matches.length === 0) {
+        resultsEl.innerHTML = '<div class="no-results">No results found.</div>';
+        return;
+    }
+    var html = '<div class="count">' + matches.length + ' result(s)</div>';
+    matches.forEach(function(p) {
+        var href = p.path === '/' ? 'index.html' : p.path.replace(/^\//, '') + '/index.html';
+        html += '<a class="result-item" href="' + href + '">' +
+            '<div class="result-title">' + esc(p.title || 'Untitled') + '</div>' +
+            '<div class="result-path">' + esc(p.path) + '</div>' +
+            '<div class="result-excerpt">' + esc(p.excerpt || p.description || '') + '</div>' +
+            '</a>';
+    });
+    resultsEl.innerHTML = html;
+}
+
+function esc(s) { var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+
+input.addEventListener('input', function() { search(this.value); });
+})();
+</script>
+</body>
+</html>
