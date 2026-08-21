@@ -1,0 +1,28 @@
+name: Deploy to Static.app
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: static-app-production
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout export
+        uses: actions/checkout@v4
+
+      - name: Deploy repository root to Static.app
+        id: deploy
+        uses: designmodo/static-app-deploy-action@v1.0.0
+        with:
+          api-key: ${{ secrets.STATIC_APP_API_KEY }}
+          build-dir: ./
